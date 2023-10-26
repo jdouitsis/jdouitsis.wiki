@@ -10,7 +10,8 @@
 > 4. Form a hypothesis about where the bug is.
 > 5. Test this hypothesis, and repeat if needed.
 > 6. Fix the bug! Check the fix, and repeat if needed.
-> 7. We go through quite a bit of this process before even touching code. This can feel counter-intuitive and is difficult to get in the habit of, because the instinct is to dive right into the code (reading it and modifying it). Let's dive into each of these steps in more detail.
+> 
+> We go through quite a bit of this process before even touching code. This can feel counter-intuitive and is difficult to get in the habit of, because the instinct is to dive right into the code (reading it and modifying it). Let's dive into each of these steps in more detail.
 
 ## [Painless functional specifications - Joel Spolsky](https://www.joelonsoftware.com/2000/10/02/painless-functional-specifications-part-1-why-bother/) 
 
