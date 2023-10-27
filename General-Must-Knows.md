@@ -1,3 +1,11 @@
+# People to know
+
+## [Joel Spolsky](https://www.joelonsoftware.com/)
+> Joel SpolskyI’m your host, Joel Spolsky, responsible for just about everything on this site. This is Joel on Software, where I’ve been ranting about software development, management, business, and the Internet since 2000, although you may have noticed I don’t publish too much here lately.
+>
+> In 2000 I co-founded Fog Creek Software, where we created lots of cool things like the [FogBugz](http://fogbugz.com/) bug tracker, [Trello](https://trello.com/), and [Glitch](https://glitch.com/). I also worked with Jeff Atwood to create [Stack Overflow](https://stackoverflow.com/) and served as CEO of Stack Overflow from 2010-2019.
+
+# Stuff to know
 ## [Semantic Versinoing](https://semver.org/)
 
 Given a version number MAJOR.MINOR.PATCH, increment the:
