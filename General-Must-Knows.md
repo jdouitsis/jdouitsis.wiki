@@ -6,6 +6,11 @@
 > In 2000 I co-founded Fog Creek Software, where we created lots of cool things like the [FogBugz](http://fogbugz.com/) bug tracker, [Trello](https://trello.com/), and [Glitch](https://glitch.com/). I also worked with Jeff Atwood to create [Stack Overflow](https://stackoverflow.com/) and served as CEO of Stack Overflow from 2010-2019.
 
 # Stuff to know
+
+## [Dev Hints](https://devhints.io/)
+
+> Hey! I'm [@rstacruz](https://ricostacruz.com/) and this is a modest collection of cheatsheets I've written.
+
 ## [Semantic Versinoing](https://semver.org/)
 
 Given a version number MAJOR.MINOR.PATCH, increment the:
