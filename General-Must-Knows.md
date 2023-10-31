@@ -1,6 +1,9 @@
 # Testing
+## YouTube Videos
+- [Why I Don’t Unit Test](https://www.youtube.com/watch?v=ZGKGb109-I4&ab_channel=Theo-t3%E2%80%A4gg)
 
-=> https://github.com/goldbergyoni/javascript-testing-best-practices#section-0%EF%B8%8F%E2%83%A3-the-golden-rule
+## Other
+- [JavaScript Testing Best Practices](https://github.com/goldbergyoni/javascript-testing-best-practices) 
 
 # People to know
 
