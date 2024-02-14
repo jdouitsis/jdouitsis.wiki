@@ -1,5 +1,16 @@
 # Books
 
+## [Pragmatic Programmer, The: Your journey to mastery, 20th Anniversary Edition](https://www.amazon.ca/dp/0135957052?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+<img width="150" align="right" alt="image" src="https://github.com/jdouitsis/jdouitsis/assets/35277234/4765463e-d446-40d9-9fd5-4bcabe125688">
+
+A Pragmatic Approach
+
+There are certain tips and tricks that apply at all levels of software development, processes that are virtually universal, and ideas that are almost axiomatic. However, these approaches are rarely documented as such; you'll mostly find them written down as odd sentences in discussions of design, project management, or coding. But for your convenience, we'll bring these ideas and processes together here.
+
+- Don’t leave “broken windows’’ (bad designs, wrong decisions, or poor code) unrepaired
+- Every piece of knowledge must have a single, unambiguous, authoritative representation within a system.
+- “Kaizen” is a Japanese term that captures the concept of continuously making many small improvements.
+
 ## [Clean Code: A Handbook of Agile Software Craftsmanship](https://www.amazon.ca/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
 <img width="150" align="right" alt="image" src="https://github.com/jdouitsis/jdouitsis/assets/35277234/96e889b7-7ac6-4777-986b-ff52477acfdc">
 
