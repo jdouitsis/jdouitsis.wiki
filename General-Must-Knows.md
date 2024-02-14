@@ -1,6 +1,4 @@
 # Testing
-## YouTube Videos
-- [Why I Don’t Unit Test](https://www.youtube.com/watch?v=ZGKGb109-I4&ab_channel=Theo-t3%E2%80%A4gg)
 
 ## Other
 - [JavaScript Testing Best Practices](https://github.com/goldbergyoni/javascript-testing-best-practices) 
