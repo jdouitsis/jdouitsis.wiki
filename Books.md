@@ -3,9 +3,18 @@
 ## [Pragmatic Programmer, The: Your journey to mastery, 20th Anniversary Edition](https://www.amazon.ca/dp/0135957052?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 <img width="150" align="right" alt="image" src="https://github.com/jdouitsis/jdouitsis/assets/35277234/4765463e-d446-40d9-9fd5-4bcabe125688">
 
-A Pragmatic Approach
+### A Pragmatic Approach
 
 There are certain tips and tricks that apply at all levels of software development, processes that are virtually universal, and ideas that are almost axiomatic. However, these approaches are rarely documented as such; you'll mostly find them written down as odd sentences in discussions of design, project management, or coding. But for your convenience, we'll bring these ideas and processes together here.
+
+### A Pragmatic Philosophy
+
+Make no mistake, it is your career, and more importantly, Topic 1, ​It's Your Life​. You own it. You're here because you know you can become a better developer and help others become better as well. You can become a Pragmatic Programmer.
+
+
+What distinguishes Pragmatic Programmers? We feel it's an attitude, a style, a philosophy of approaching problems and their solutions. They think beyond the immediate problem, placing it in its larger context and seeking out the bigger picture. After all, without this larger context, how can you be pragmatic? How can you make intelligent compromises and informed decisions?
+
+### Some highlighted tips from the book
 
 - Don’t leave “broken windows’’ (bad designs, wrong decisions, or poor code) unrepaired
 - Every piece of knowledge must have a single, unambiguous, authoritative representation within a system.
